@@ -8,5 +8,8 @@ systeme: [incms, statamic, wordpress]
 schwere: ausfall
 start: "2026-12-02 13:54"
 ende: ""
+updates:
+  - zeit: "2026-12-02 13:54"
+    text: "Kündigen können wir nicht mehr, er ist ja schon gekündigt."
 ---
-Kündigen können wir nicht mehr, er ist ja schon gekündigt.
+Wir weinen
