@@ -7,6 +7,6 @@ titel: "Durch eine Störung bei einem Dienstleister waren unsere Systeme nicht e
 systeme: [rz-ch, statamic]
 schwere: ausfall
 start: "2026-12-24 06:25"
-ende: ""
+ende: "2026-12-24 07:17"
 ---
 Wir untersuchen den Vorfall.
