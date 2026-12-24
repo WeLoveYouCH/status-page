@@ -3,7 +3,7 @@
 # sondern im Issue: https://github.com/WeLoveYouCH/status-page/issues/7
 issue: 7
 typ: stoerung
-titel: "Durch eine Störung bei einem Dienstleister sind unsere Systeme nicht erreichbar"
+titel: "Durch eine Störung bei einem Dienstleister waren unsere Systeme nicht erreichbar"
 systeme: [rz-ch, statamic]
 schwere: ausfall
 start: "2026-12-24 06:25"
