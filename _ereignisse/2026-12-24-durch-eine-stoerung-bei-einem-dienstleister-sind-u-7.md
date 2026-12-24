@@ -4,7 +4,7 @@
 issue: 7
 typ: stoerung
 titel: "Durch eine Störung bei einem Dienstleister sind unsere Systeme nicht erreichbar"
-systeme: [rz-ch, wordpress, statamic]
+systeme: [rz-ch, statamic]
 schwere: ausfall
 start: "2026-12-24 06:25"
 ende: ""
